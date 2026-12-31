@@ -1,0 +1,13 @@
+services:
+  - type: worker
+    name: hamama1283-bot
+    runtime: node
+    plan: 0.5c-512mb
+    numInstances: 1
+    buildCommand: npm test
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: BOT_TOKEN
+        sync: false

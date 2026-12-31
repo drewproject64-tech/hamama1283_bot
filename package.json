@@ -1,0 +1,11 @@
+{
+  "name": "hamama1283-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node bot.js",
+    "test": "node --test"
+  }
+}
